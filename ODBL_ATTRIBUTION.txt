@@ -1,0 +1,40 @@
+FlockGuard ALPR Camera Dataset — Attribution & License
+=======================================================
+
+This dataset is a derivative database of OpenStreetMap (OSM) data. It is
+licensed under the Open Database License (ODbL) v1.0.
+
+Source
+------
+"Automated License Plate Recognition" (ALPR) / traffic-camera points are mapped
+in OpenStreetMap using the tag  surveillance:type=ALPR  (on nodes and, rarely,
+ways). This dataset was extracted from the live OSM database via the public
+Overpass API, filtered to that tag, scoped to the United States and Canada
+(ISO 3166-2 administrative areas), then deduplicated and validated.
+
+Attribution (required by ODbL)
+------------------------------
+© OpenStreetMap contributors.
+
+This product includes OpenStreetMap® data, licensed under the Open Data Commons
+Open Database License (ODbL). You must attribute "OpenStreetMap" and a link to
+the database in any public use of this data or derivatives.
+
+Links:
+  OpenStreetMap (attribution): https://www.openstreetmap.org/copyright
+  ODbL 1.0 (license + legal):  https://opendatacommons.org/licenses/odbl/1-0/
+  Overpass API:                https://overpass-api.de/
+
+Derivative-work notes (ODbL share-alike)
+----------------------------------------
+Because this is a derivative database, redistributing it (in whole or in part)
+requires passing it on under the same ODbL terms and keeping this attribution
+intact. The FlockGuard app shows this attribution on the camera-data status
+screen. The generated SQLite dataset and its companion stats/version files are
+distributed under the ODbL along with this file.
+
+No warranty
+-----------
+Camera positions come from community mapping and may be inaccurate, outdated,
+or incomplete. This data is provided "as is", without warranty of any kind. Do
+not rely on it as the sole basis for any safety-critical decision.
